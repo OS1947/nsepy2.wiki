@@ -1,6 +1,6 @@
 This is where you learn how to use this package
 
-## NSEpy
+## [NSEpy](https://github.com/OS1947/nsepy2/wiki/Documentation-for-NSEpy)
 
 
 
